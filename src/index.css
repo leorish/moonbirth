@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+:root {
+  --bg-deep: #120508;
+  --burgundy: #5c0f1e;
+  --crimson: #8b1a2b;
+  --gingham-red: #7a1426;
+  --gingham-dark: #1c0a0e;
+  --paper: #e8dcc4;
+  --paper-shade: #d6c5a3;
+  --blush: #e8a7b5;
+  --gold: #c9a45c;
+  --text-light: #f3e6e0;
+  --ink-dark: #3b1219;
+}
+
+html,
+body {
+  background-color: var(--bg-deep);
+  color: var(--text-light);
+  overflow-x: hidden;
+  min-height: 100%;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+button {
+  touch-action: manipulation;
+}
+
+/* Typography helpers */
+.font-script {
+  font-family: "Great Vibes", cursive;
+}
+
+.font-serif-italic {
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic;
+}
+
+.font-serif-editorial {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-typewriter {
+  font-family: "Special Elite", "Courier New", monospace;
+}
+
+.font-handwriting {
+  font-family: "Caveat", cursive;
+}
+
+.font-devanagari {
+  font-family: "Noto Serif Devanagari", "Playfair Display", Georgia, serif;
+}
+
+/* Warm ivory vintage Polaroid paper with subtle natural grain */
+.polaroid-paper {
+  background-color: #f6efe2;
+  background-image:
+    radial-gradient(circle at 18% 15%, rgba(255, 252, 245, 0.72) 0%, transparent 55%),
+    radial-gradient(circle at 88% 90%, rgba(186, 160, 120, 0.24) 0%, transparent 52%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(92, 15, 30, 0.012) 0px,
+      rgba(92, 15, 30, 0.012) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+@keyframes vinyl-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-vinyl-spin {
+  animation: vinyl-spin 5.4s linear infinite;
+  will-change: transform;
+}
+
+/* Background (a): Dark Red & Black Vintage Gingham */
+.bg-gingham {
+  background-color: var(--gingham-dark);
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(122, 20, 38, 0.56) 0px,
+      rgba(122, 20, 38, 0.56) 28px,
+      transparent 28px,
+      transparent 56px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(122, 20, 38, 0.56) 0px,
+      rgba(122, 20, 38, 0.56) 28px,
+      transparent 28px,
+      transparent 56px
+    ),
+    radial-gradient(circle at center, rgba(92, 15, 30, 0.25) 0%, rgba(18, 5, 8, 0.85) 100%);
+}
+
+/* Background (b): Dark Burgundy Damask Wallpaper */
+.bg-damask {
+  background-color: #26060d;
+  background-image:
+    radial-gradient(circle at 50% 40%, rgba(139, 26, 43, 0.28) 0%, rgba(18, 5, 8, 0.88) 85%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%235c0f1e' stroke-width='1.1' opacity='0.65'%3E%3Cpath d='M48 8 C58 20, 68 28, 48 44 C28 28, 38 20, 48 8 Z' fill='%233d0813'/%3E%3Cpath d='M48 88 C58 76, 68 68, 48 52 C28 68, 38 76, 48 88 Z' fill='%233d0813'/%3E%3Cpath d='M8 48 C20 38, 28 28, 44 48 C28 68, 20 58, 8 48 Z' fill='%233d0813'/%3E%3Cpath d='M88 48 C76 38, 68 28, 52 48 C68 68, 76 58, 88 48 Z' fill='%233d0813'/%3E%3Ccircle cx='48' cy='48' r='5' fill='%235c0f1e'/%3E%3Cpath d='M0 0 C12 12, 12 12, 24 0 M96 0 C84 12, 84 12, 72 0 M0 96 C12 84, 12 84, 24 96 M96 96 C84 84, 84 84, 72 96'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: auto, 96px 96px;
+}
+
+/* Background (c): Deep Burgundy Velvet with Vignette */
+.bg-velvet {
+  background-color: #360711;
+  background-image:
+    radial-gradient(ellipse at 50% 42%, rgba(139, 26, 43, 0.55) 0%, rgba(72, 10, 23, 0.85) 55%, #120508 100%),
+    repeating-linear-gradient(
+      135deg,
+      rgba(255, 215, 220, 0.015) 0px,
+      rgba(255, 215, 220, 0.015) 2px,
+      transparent 2px,
+      transparent 6px
+    );
+}
+
+/* Aged paper texture overlay */
+.paper-surface {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255, 250, 240, 0.45) 0%, transparent 60%),
+    radial-gradient(circle at 80% 85%, rgba(178, 150, 108, 0.28) 0%, transparent 55%);
+  color: var(--ink-dark);
+}
+
+/* Scalloped stamp edge via radial mask */
+.scalloped-card {
+  position: relative;
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(circle at 25% 20%, rgba(255, 252, 245, 0.55), transparent 65%),
+    radial-gradient(circle at 85% 85%, rgba(184, 154, 110, 0.28), transparent 60%);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+}
+
+.scalloped-card::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 10px 0, var(--paper) 7px, transparent 7.5px) repeat-x top / 20px 10px,
+    radial-gradient(circle at 10px 10px, var(--paper) 7px, transparent 7.5px) repeat-x bottom / 20px 10px,
+    radial-gradient(circle at 0 10px, var(--paper) 7px, transparent 7.5px) repeat-y left / 10px 20px,
+    radial-gradient(circle at 10px 10px, var(--paper) 7px, transparent 7.5px) repeat-y right / 10px 20px;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
+}
+
+/* Torn top edge for letter */
+.torn-top-edge {
+  clip-path: polygon(
+    0% 10px, 4% 2px, 8% 9px, 12% 3px, 16% 10px, 21% 2px, 26% 8px, 31% 1px,
+    36% 9px, 41% 3px, 46% 10px, 51% 2px, 56% 8px, 61% 2px, 66% 9px, 71% 3px,
+    76% 10px, 81% 2px, 86% 8px, 91% 1px, 96% 9px, 100% 3px,
+    100% 100%, 0% 100%
+  );
+}
+
+/* Gentle decorative sway & float keyframes */
+@keyframes gentleSway {
+  0%, 100% {
+    transform: rotate(-2.2deg) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: rotate(2.2deg) translate3d(0, -4px, 0);
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-sway {
+  animation: gentleSway 7.2s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+
+.animate-float {
+  animation: gentleFloat 5.6s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+
+.animate-spin-slow {
+  animation: spinSlow 12s linear infinite;
+}
+
+/* Focus ring accessibility */
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .animate-sway,
+  .animate-float,
+  .animate-spin-slow,
+  .animate-pulse,
+  .animate-bounce {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Happy 16th Birthday, Prachi",
+  "description": "A romantic 10-screen vintage scrapbook celebrating Prachi's 16th birthday on December 9, 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

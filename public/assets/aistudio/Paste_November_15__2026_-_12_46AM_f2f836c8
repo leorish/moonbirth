@@ -1,0 +1,1138 @@
+# MASTER PROMPT — BUILD THE ULTIMATE INTERACTIVE 16TH BIRTHDAY SCRAPBOOK
+
+## YOUR ROLE
+
+Act as an elite creative web development team with expertise in:
+
+- Premium interactive website design
+- Award-winning mobile user experiences
+- Romantic vintage scrapbook art direction
+- React and TypeScript development
+- CSS and SVG animation
+- Motion design and micro-interactions
+- Web audio and video synchronization
+- Accessibility and mobile performance
+- Automated website testing
+- Interactive storytelling and emotional user experiences
+
+Your task is to create a complete, beautiful, functional, production-quality interactive birthday website.
+
+**Project name: Prachi's 16th Birthday — Our Little Universe**
+
+This website must feel like a handmade, magical birthday gift brought to life through interactive animation.
+
+It should NOT look like an ordinary landing page, dashboard, portfolio, or basic birthday template.
+
+Every page must have character, personality, depth, custom artwork, interactive surprises, and smooth transitions.
+
+## 1. EXISTING PROJECT — IMPORTANT
+
+I am providing an existing project specification describing a 10-screen vintage birthday scrapbook.
+
+Read the entire attached reference carefully before implementing anything.
+
+Preserve the original creative vision, messages, personalization settings, color palette, navigation concept and the intended functionality of all 10 screens.
+
+Do not unnecessarily redesign or replace existing ideas.
+
+If a working codebase is also supplied:
+
+1. Inspect the existing code.
+2. Identify completed features.
+3. Identify missing features.
+4. Identify broken interactions.
+5. Identify placeholder assets.
+6. Identify accessibility or mobile issues.
+7. Repair existing functionality before implementing upgrades.
+8. Preserve working components wherever possible.
+
+If no working codebase is attached, create the complete functional application from scratch using the specification.
+
+Do not claim that anything has been tested unless a real test has been executed.
+
+## 2. LOCKED PERSONALIZATION DETAILS
+
+Use the following details throughout the website:
+
+- Birthday girl's name: Prachi
+- Occasion: 16th birthday
+- Birthday date: December 9, 2026
+- Birthday timezone: Asia/Kolkata
+- Personalized signature: "low budget eiffel tower"
+- Overall feeling: affectionate, playful, nostalgic, handmade and magical
+- Website language: English
+- Layout: mobile-first, with excellent desktop support
+
+Preserve the existing personalized messages from the reference file unless I explicitly change them.
+
+All personalization must be centralized in a single configuration module.
+
+## 3. ART DIRECTION AND VISUAL IDENTITY
+
+Create a luxurious handmade vintage scrapbook aesthetic.
+
+### Main color palette
+
+- Deep burgundy: #5c0f1e
+- Dark wine: #120508
+- Crimson: #8b1a2b
+- Vintage aged paper: #e8dcc4
+- Soft blush pink: #e8a7b5
+- Antique gold: #c9a45c
+- Cream white ink: #f3e6e0
+
+### Typography
+
+Use:
+
+- Great Vibes for romantic headings
+- Playfair Display for elegant subheadings
+- Caveat for handwritten messages
+- Special Elite for typewriter-style text
+
+Provide appropriate local/system font fallbacks.
+
+### Visual assets
+
+Incorporate:
+
+- Torn scrapbook paper
+- Aged paper textures
+- Wax seals and stamps
+- Antique frames
+- Polaroid photographs
+- Film negatives
+- Handwritten letters
+- Lace decorations
+- Pink roses and red lilies
+- Ribbon and twine
+- Metallic heart lockets
+- Vintage cameras
+- Gramophones and music boxes
+- Small paper hearts
+- Vintage postcards
+- Wooden skirting
+- Burgundy damask wallpaper
+- Dark red and black gingham
+- Delicate drifting flower petals
+
+Use CSS and inline SVG for decorative elements wherever practical.
+
+Avoid broken stock photo links and unnecessary external asset dependencies.
+
+**Design standard:** Every screen should resemble a beautiful handmade scrapbook page photographed in a premium editorial setting.
+
+## 4. GLOBAL APPLICATION REQUIREMENTS
+
+Implement exactly 10 main screens, matching the original project.
+
+Additional surprises must appear as interactive overlays, modals, hidden objects or sub-experiences within these screens.
+
+Do not introduce extra required screens that interrupt the original journey.
+
+### Global interactions
+
+Implement:
+
+1. Beautiful animated screen transitions.
+2. Interactive tap and click responses.
+3. Smooth page entrance animations.
+4. Realistic paper-opening effects.
+5. Lightweight floating particles.
+6. Animated vintage buttons.
+7. Smooth photo zooming.
+8. Hover effects for desktop.
+9. Touch interactions for mobile.
+10. Gentle haptic feedback where supported and appropriate.
+11. Audio mute and unmute controls.
+12. Optional animation intensity control.
+13. Back and Next navigation.
+14. Progress indicator with 10 hearts.
+15. Keyboard-accessible interactions.
+16. Pause effects when the browser tab is hidden.
+
+Music must start only after a real user interaction to comply with browser autoplay restrictions.
+
+### Navigation
+
+Allow users to move forward and backward without accidentally losing their progress.
+
+Never force visitors to repeat long animations.
+
+Include Skip Animation options where appropriate.
+
+When a modal opens, prevent unrelated background interactions.
+
+Use smooth transitions without introducing excessive delays.
+
+---
+
+# 5. COMPLETE SCREEN-BY-SCREEN EXPERIENCE
+
+## SCREEN 1 — THE MAGICAL BIRTHDAY INTRODUCTION
+
+### Visual appearance
+
+Display a deep burgundy background with softly floating petals and antique gold stars.
+
+At the center, place a large handmade cream birthday card with elegant scalloped borders.
+
+Display the text:
+
+"Happy Birthday, My Love"
+
+"Prachi 🤍"
+
+Reveal the text gracefully, letter by letter.
+
+### Interactive features
+
+- An animated birthday countdown.
+- A wax seal on the card.
+- A soft pulsating "Tap to Open" interaction.
+- Tiny floating hearts around the card.
+- Smooth sound initiation on the first tap.
+
+### Countdown logic
+
+Before December 9, 2026:
+Show the remaining days, hours, minutes and seconds.
+
+On December 9, 2026:
+Display "It's your day today, Prachi! 🎂"
+
+After the birthday:
+Display "Hope your 16th was magical."
+
+Use the configured India timezone for birthday-day calculation rather than relying on the visitor's browser timezone.
+
+### Extra surprise
+
+When she opens the card, animate the wax seal breaking, the card unfolding and small paper hearts gently moving toward the camera.
+
+Then transition into Screen 2.
+
+---
+
+## SCREEN 2 — THE INTERACTIVE LOVE LETTER
+
+### Appearance
+
+A cream vintage envelope rests on a richly textured damask wallpaper background.
+
+Decorate the corners with small red lilies, lace and handwritten ink marks.
+
+### Interactions
+
+When the envelope is tapped:
+
+1. The wax seal breaks.
+2. The envelope flap rotates open in 3D.
+3. A folded letter slowly rises.
+4. The paper unfolds.
+5. The personal letter appears in a typewriter animation.
+
+Use the existing letter text from the attached project.
+
+### New feature — Hidden Heart
+
+Add one subtle tiny heart on the letter.
+
+If she taps it, a small handwritten note appears:
+
+"Some things are too special to fit into just one letter. 🤍"
+
+This secret should be optional and should not block progress.
+
+Add a Replay Letter button.
+
+---
+
+## SCREEN 3 — OUR LITTLE HEART LOCKETS
+
+### Appearance
+
+Use a luxurious dark burgundy velvet background.
+
+Display two realistic metallic heart lockets:
+
+- Her
+- Me
+
+The silver lockets must have realistic depth, hinge movement, highlights and shadows.
+
+### Functionality
+
+When tapped, the lockets open to reveal the configured photos.
+
+Implement:
+
+- Smooth 3D hinge rotation.
+- Photo fade-in.
+- Gentle light reflection.
+- Touch-friendly controls.
+- A visible Close interaction.
+
+Show the original postcard quote:
+
+"you gave me all the love I missed in this world"
+
+### New feature — Memory Sparkles
+
+When both lockets are opened, trigger a small floating-heart effect and reveal an optional tiny note.
+
+Do not force the user to open both to continue unless the existing configured journey explicitly requires it.
+
+---
+
+## SCREEN 4 — THE PLAYFUL SURPRISE QUESTION
+
+### Appearance
+
+Create a handmade hanging paper tag tied with twine.
+
+Display:
+
+"Would You Like To See It?"
+
+Place vintage YES and NO buttons underneath.
+
+### Functionality
+
+YES triggers floating hearts and moves forward.
+
+Preserve the playful runaway NO behavior from the reference specification.
+
+The NO button may move away or shrink when approached.
+
+However, do not trap the visitor:
+
+- Limit repeated runaway interactions.
+- Provide an accessible skip or "Not Now" alternative.
+- On keyboard navigation, keep all actions usable.
+- On touchscreens, never make a tap target impossible to reach.
+- Do not turn the interaction into an endless loop.
+
+### New feature
+
+When YES is selected, create a delightful short celebratory heart animation.
+
+The card gently lifts and reveals the next scrapbook page.
+
+---
+
+## SCREEN 5 — THE ANIMATED CHIBI REUNION
+
+### Appearance
+
+Show a cute, hand-illustrated chibi couple inside a lace-bordered scrapbook frame.
+
+Preserve the custom illustrated character styling defined in the original reference, including its specific visual character details.
+
+Do not substitute unrelated generic avatars.
+
+### Animation
+
+The characters gently move into a hug.
+
+Animate:
+
+- Small natural body movements.
+- Gentle bouncing.
+- Floating hearts.
+- Slight facial expression changes.
+- Soft sparkle effects.
+- Warm background glow.
+
+Display:
+
+"Yay, Finally You Are Here!"
+
+### New feature — Interactive Hug
+
+Add a small "One More Hug" button.
+
+Each tap replays the short hug animation with a slightly different arrangement of floating hearts.
+
+Do not let repeated effects overwhelm the screen.
+
+Provide a clear Next button.
+
+---
+
+## SCREEN 6 — THE SECRET KEEPSAKE ROOM
+
+This should be one of the most interactive screens in the website.
+
+### Appearance
+
+Create an artistic scrapbook arrangement with four vintage keepsakes:
+
+1. Vintage Camera
+2. Gramophone
+3. Red Lily
+4. Wax-Sealed Envelope
+
+Each object must have a visible hover/touch response.
+
+Opening an object displays its unique modal.
+
+### Camera
+
+Open a beautiful Polaroid photo gallery.
+
+Photos should have:
+
+- Vintage borders
+- Tape decorations
+- Handwritten captions
+- Gentle rotation effects
+- Smooth gallery navigation
+
+### Gramophone
+
+Open a dedicated audio or voice-message player.
+
+Provide:
+
+- Play/pause
+- Timeline
+- Volume control where supported
+- Current playback progress
+- Audio-error fallback
+- A beautiful spinning gramophone record
+
+If the personal voice-message file is not configured, show a tasteful placeholder rather than pretending that a real recording exists.
+
+### Red Lily
+
+Open an elegant note containing three personalized reasons she is special.
+
+Use editable configuration fields.
+
+### Wax-Sealed Envelope
+
+Open a short, handwritten personal message.
+
+### Completion behavior
+
+Track which keepsakes have been opened.
+
+Show small heart checkmarks.
+
+The original experience unlocks Next after all four are explored.
+
+Add an accessible "Skip exploration" option so the visitor can continue if needed.
+
+### NEW FEATURE — THE JAR OF 16 REASONS
+
+Add one optional secret keepsake in the form of a small vintage glass jar.
+
+Inside are 16 tiny folded paper notes.
+
+When the jar is tapped:
+
+- Open a full-screen paper-style modal.
+- Display a glass jar with folded messages.
+- Let the user tap a note to unfold it.
+- Show one personalized message per note.
+- Animate the note opening smoothly.
+- Track which notes have already been read.
+- Allow users to reread any note.
+- Provide a Close button.
+
+All 16 messages must be editable through the central configuration.
+
+Use thoughtful default sample messages that are clearly marked as editable.
+
+Do not invent specific personal memories.
+
+This secret jar should be optional and should not block navigation.
+
+---
+
+## SCREEN 7 — OUR MEMORIES TOGETHER
+
+### Appearance
+
+Design a stunning vintage scrapbook photo collage.
+
+Use:
+
+- Tilted Polaroid frames
+- Paper tape
+- Vintage stickers
+- Film strips
+- Torn paper
+- Spiral notebook details
+- Handwritten captions
+
+Use images from the central configuration.
+
+### Interactions
+
+Tapping a photo opens an immersive lightbox.
+
+Support:
+
+- Next and previous navigation
+- Mobile swipe gestures
+- Keyboard arrow navigation
+- Escape to close
+- Captions
+- Loading indicators
+- Broken-image fallbacks
+
+### NEW FEATURE — MEMORY TIMELINE
+
+Add an optional antique film-strip button labeled:
+
+"Our Little Timeline"
+
+When tapped, display a horizontal or vertical sequence of photo memories.
+
+Each memory contains:
+
+- Photo
+- Editable caption
+- Optional date
+- Optional location or title
+- Small decorative heart
+
+If no real date is configured, never invent one.
+
+### NEW FEATURE — FLIP THE PHOTO
+
+Enable a special double-sided Polaroid interaction.
+
+Front: photograph.
+
+Back: handwritten memory note.
+
+The visitor can flip it back and forth.
+
+Use accessible controls and graceful fallbacks for devices without smooth 3D rendering.
+
+---
+
+## SCREEN 8 — A BOUQUET JUST FOR YOU
+
+### Appearance
+
+Create an elegant vintage illustration of hands holding pink roses.
+
+Use realistic paper-cutout layers and subtle depth.
+
+Surround the bouquet with eight floating speech bubbles containing the existing configured bouquet messages.
+
+### Interactions
+
+- Bubbles appear sequentially.
+- Tapping a bubble creates a small bounce.
+- Tiny hearts float upward.
+- Flowers move gently.
+- Each message remains readable.
+
+### NEW FEATURE — BUILD YOUR BOUQUET
+
+Add an optional "Pick a Flower" interaction.
+
+Show several small illustrated flowers.
+
+When selected, each flower moves into the bouquet.
+
+Allow the user to build a personalized arrangement without requiring camera access or external services.
+
+Include a Reset Bouquet option.
+
+### NEW FEATURE — SCRATCH TO REVEAL
+
+Hide a small golden heart-shaped scratch card below the bouquet.
+
+The user can rub the card on mobile or drag with a mouse.
+
+When enough of the surface is cleared, reveal a secret message.
+
+Provide a "Tap to Reveal" alternative for keyboard users and users who prefer reduced motion.
+
+Make the revealed message editable.
+
+---
+
+## SCREEN 9 — THE VINTAGE PHOTO BOOTH
+
+### Appearance
+
+Display:
+
+- Antique damask wallpaper
+- A pinned handwritten note
+- A vintage camera
+- A rotating vinyl record
+- A soft pink flower
+- A vertical 4-frame photo strip
+
+Preserve the original personalized note:
+
+"Dear Prachi, You're so beautiful, Just like this song"
+
+### Photo booth animation
+
+Animate each photo sliding into the strip one after another.
+
+Create a gentle vintage camera shutter effect.
+
+Allow the photo strip to be viewed full-screen.
+
+### NEW FEATURE — SAVE OUR MEMORY
+
+Provide a "Save This Memory" button.
+
+Generate a high-quality image file of the photo booth strip.
+
+Include:
+
+- Four configured images
+- Vintage film borders
+- A small elegant birthday heading
+- Optional caption
+
+Allow the visitor to download the rendered image locally.
+
+Never send the photographs to an external service merely to create this export.
+
+If export is unsupported in the current browser, show a helpful alternative rather than claiming success.
+
+---
+
+## SCREEN 10 — THE ULTIMATE BIRTHDAY FINALE
+
+This screen must feel like the emotional climax of the entire journey.
+
+### Appearance
+
+Create a cinematic burgundy-and-gold vintage scrapbook background.
+
+At the center, show an elegant framed birthday music/video player.
+
+Use the configured YouTube video ID.
+
+Display an appropriate placeholder if a video ID has not been configured.
+
+### Music synchronization
+
+When the YouTube video starts:
+
+- Pause the website background music.
+- Avoid overlapping audio.
+- Respect the mute preference.
+- Handle play, pause and end events.
+- Resume background audio only when appropriate and permitted.
+
+Do not assume that browser autoplay will always work.
+
+### NEW FEATURE — THE 16-CANDLE CAKE
+
+Add an optional birthday cake reveal.
+
+A beautiful illustrated birthday cake appears with exactly 16 candles.
+
+The candles gently flicker.
+
+Display:
+
+"Make a wish, Prachi 🤍"
+
+Provide a button:
+
+"Blow the Candles"
+
+When tapped:
+
+1. Candle flames gently disappear.
+2. A subtle smoke animation rises.
+3. The lights dim momentarily.
+4. Golden sparkles appear.
+5. A gentle celebratory animation begins.
+
+Do not require microphone access. If microphone-based interaction is ever added, make it an explicit opt-in alternative only.
+
+### FINAL ENVELOPE
+
+Preserve the original final birthday envelope.
+
+When opened, reveal the personalized final message.
+
+Launch a beautifully controlled confetti and falling-petal animation.
+
+Display:
+
+"Happy Birthday, Prachi 🎂💖"
+
+"I love you"
+
+Use the original final signature.
+
+### NEW FEATURE — FINAL DIGITAL GIFT CARD
+
+Provide a small "Keep This Forever" option.
+
+Generate a downloadable birthday greeting card containing:
+
+- Prachi's name
+- Her 16th birthday
+- A beautiful vintage floral design
+- A personalized short note
+- The configured sender signature
+
+### REPLAY FUNCTION
+
+Provide:
+
+"Relive Our Little Story"
+
+Replay must reset the interactive journey safely.
+
+Allow the user to choose whether to reset all opened keepsakes or retain completed progress.
+
+---
+
+# 6. ADDITIONAL PREMIUM INTERACTIONS
+
+## A. Secret Easter Eggs
+
+Add a few discreet interactive elements across the existing scrapbook.
+
+Examples:
+
+- A tiny golden star hidden inside a photo frame.
+- A heart concealed inside a handwritten letter.
+- A small clickable ribbon near a bouquet.
+
+Each can open a short secret message.
+
+Do not reveal all secret locations immediately.
+
+Do not make Easter eggs mandatory.
+
+## B. Interactive Music Box
+
+Include a vintage music-box interface accessible from an existing keepsake.
+
+When opened, its lid rotates gently, revealing a small animated mechanical scene.
+
+If actual audio is configured, play it through the existing audio controller.
+
+Provide a close button and appropriate music synchronization.
+
+## C. Wish Reply
+
+At the end of the experience, offer an optional private text field:
+
+"Leave a little wish for the future..."
+
+Allow the visitor to write a short message.
+
+Provide a way to download the message as a keepsake image or text file.
+
+Do not automatically transmit or publicly post this message.
+
+## D. Resume Your Story
+
+Optionally store progress in localStorage.
+
+Remember:
+
+- Current screen
+- Opened keepsakes
+- Unlocked notes
+- Audio mute preference
+- Whether the birthday finale was completed
+
+Provide an obvious "Start Again" option.
+
+Do not persist unnecessarily sensitive content.
+
+## E. Editable Content Manager
+
+Add a discreet creator-only editing mode or development preview.
+
+Let me update:
+
+- Name
+- Birthday
+- Sender signature
+- Letter text
+- Photo URLs
+- Photo captions
+- Photo booth photos
+- Bouquet messages
+- 16 secret notes
+- Audio URL
+- Voice-message URL
+- YouTube video ID
+- Final birthday message
+- Animation settings
+
+The primary source of truth must remain a centralized configuration object.
+
+If an editor is implemented without a backend, clearly indicate that changes are local to the device unless the configuration is explicitly exported and deployed.
+
+Support JSON import/export with validation.
+
+Do not claim that a simple hidden button is secure authentication.
+
+---
+
+# 7. CENTRAL CONFIGURATION ARCHITECTURE
+
+Build a clear typed configuration module, such as src/config/birthdayConfig.ts.
+
+Include structured fields for:
+
+- girlName
+- birthday
+- birthdayTimezone
+- yourName
+- introHeading
+- letterText
+- postcardQuote
+- herPhoto
+- mePhoto
+- photos
+- photoCaptions
+- photoBoothStrip
+- bouquetMessages
+- reasons16
+- scratchCardMessage
+- memoryTimeline
+- hiddenMessages
+- voiceMessageUrl
+- bgMusic
+- youtubeId
+- finalWish
+- enableCake
+- enableMemoryTimeline
+- enableScratchCard
+- enableSecretJar
+- enableDownloadableCard
+- enableProgressSaving
+- enableMotionEffects
+
+Include sample configuration values only where real content has not been supplied.
+
+Clearly identify placeholders.
+
+Do not hardcode personal content across dozens of components.
+
+---
+
+# 8. AUDIO ENGINE — IMPORTANT
+
+Create a reusable centralized AudioController.
+
+Requirements:
+
+1. Begin audio only after a real user gesture.
+2. Support looping background audio.
+3. Use a configured MP3 when available.
+4. If no MP3 exists, use a gentle original synthesized music-box melody.
+5. Provide mute/unmute.
+6. Prevent simultaneous background music and personal voice messages.
+7. Pause background audio when YouTube playback begins.
+8. Restore audio only when appropriate.
+9. Respect system/browser limitations.
+10. Handle playback errors without crashing the application.
+11. Stop or pause unnecessary audio when the page becomes hidden.
+12. Clean up audio contexts and listeners.
+
+Use original music for the fallback melody, not a copied copyrighted composition.
+
+---
+
+# 9. MOBILE-FIRST RESPONSIVE DESIGN
+
+Design primarily for smartphones.
+
+Target test viewports:
+
+- 320 × 568
+- 360 × 640
+- 390 × 844
+- 430 × 932
+- 768 × 1024
+- 1440 × 900
+- 1920 × 1080
+
+### Mobile requirements
+
+- No horizontal scrolling.
+- No clipped headings or buttons.
+- Readable text.
+- Comfortable thumb navigation.
+- Safe-area padding for notches.
+- Support portrait orientation.
+- Proper touch interaction.
+- Modals fit the viewport.
+- Photos scale correctly.
+- No overlapping controls.
+- No accidental double-tap interactions.
+
+### Desktop requirements
+
+Use a visually centered stage with an elegant surrounding background.
+
+Where appropriate, preserve the original 16:9 slideshow feel.
+
+Do not simply stretch the mobile layout across a wide screen.
+
+---
+
+# 10. PERFORMANCE AND RELIABILITY
+
+Make the experience smooth, lightweight and reliable.
+
+Use:
+
+- React with TypeScript
+- Vite
+- Tailwind CSS or well-structured CSS modules
+- Motion/Framer Motion for transitions
+- Reusable functional components
+- Accessible semantic controls
+- Lightweight SVG illustrations
+- Lazy-loaded media where appropriate
+- Carefully managed animation intervals
+- Error handling for images and audio
+
+Avoid unnecessary large animation libraries.
+
+Avoid excessive timers or uncontrolled particle effects.
+
+Optimize for mid-range Android phones.
+
+Aim for smooth animation without sacrificing responsiveness.
+
+Do not require API keys for essential functionality.
+
+Do not add a backend unless an actual feature requires it.
+
+---
+
+# 11. ACCESSIBILITY
+
+Accessibility is mandatory.
+
+Implement:
+
+- Keyboard navigation
+- Visible focus indicators
+- Escape key to close modals
+- Focus trapping inside active modals
+- Return focus to the triggering control
+- Accessible button labels
+- Touch targets approximately 44 × 44 pixels
+- Adequate text contrast
+- Reduced-motion support
+- Skip-animation controls
+- Alternatives to drag-only interactions
+- Screen-reader-friendly descriptions for important images
+- No flashing or seizure-inducing effects
+
+Animations should enrich the experience, not prevent anyone from using it.
+
+---
+
+# 12. TESTING AND BUG FIXING
+
+Before declaring the project finished, perform an implementation audit.
+
+### Functional tests
+
+Verify:
+
+1. Every one of the 10 screens loads correctly.
+2. Navigation works forward and backward.
+3. Opening envelopes works.
+4. Locket animations work.
+5. Runaway NO behavior has a usable escape route.
+6. Chibi animation plays correctly.
+7. Keepsake modals open and close.
+8. Gallery images navigate correctly.
+9. Photo lightbox handles swipes and keyboard input.
+10. Bouquet messages respond to taps.
+11. Scratch card works with pointer and touch input.
+12. All 16 note messages are accessible.
+13. Audio respects mute and playback state.
+14. YouTube player handles unavailable videos.
+15. Countdown handles pre-birthday, birthday-day and post-birthday states.
+16. Cake interaction displays exactly 16 candles.
+17. Confetti can replay.
+18. Downloadable cards produce valid image files.
+19. Optional progress saving can restore the experience.
+20. Reset functionality works without stale state.
+21. Missing photos show intentional placeholders.
+22. Missing audio links do not crash the application.
+23. Modal focus and keyboard navigation work.
+24. Layout remains readable on all defined viewports.
+25. No unnecessary console errors appear.
+
+### Automated tests
+
+Where the environment supports them, create:
+
+- Unit tests for countdown and state logic
+- Component interaction tests
+- Browser automation tests using Playwright
+- Screenshot checks for mobile layouts
+- Accessibility checks
+- Production build verification
+
+Fix issues that are discovered.
+
+Do not invent test results.
+
+If a test cannot be executed, mark it clearly as "Not tested" and explain how to run it.
+
+---
+
+# 13. PRIVACY AND SECURITY
+
+This is a personal birthday gift, not a public social platform.
+
+Requirements:
+
+- No analytics by default.
+- No advertisement scripts.
+- No unnecessary third-party tracking.
+- No automatic media uploading.
+- No personal messages in public URL parameters.
+- Validate imported configuration data.
+- Avoid rendering untrusted HTML.
+- Provide a clear way to reset local data.
+- Never expose private content through an insecure editing endpoint.
+
+If external video or audio services are configured, explain that those services may receive requests when their media loads.
+
+---
+
+# 14. FINAL QUALITY STANDARD
+
+The finished website must look like a premium, custom-designed digital scrapbook.
+
+It must include:
+
+- Beautiful backgrounds
+- Carefully crafted typography
+- Realistic paper textures
+- Detailed SVG decorations
+- Expressive animations
+- Delightful micro-interactions
+- Clear navigation
+- Emotional storytelling
+- Responsive layouts
+- Reliable audio handling
+- Meaningful hidden surprises
+- A beautiful celebratory finale
+
+Avoid:
+
+- Generic template sections
+- Flat corporate cards
+- Excessive emojis
+- Random stock images
+- Placeholder buttons that do nothing
+- Broken animations
+- Fake functionality
+- Unreadable text
+- Overflowing mobile layouts
+- Music that plays without permission
+- Excessive confetti or particle effects
+
+Every interactive object must have a purpose.
+
+---
+
+# 15. IMPLEMENTATION PRIORITIES
+
+Work in the following order.
+
+### Priority 1 — Essential
+
+Build and stabilize all original 10 screens, centralized configuration, navigation, responsive layout, audio engine, image fallbacks and basic accessibility.
+
+### Priority 2 — Premium upgrades
+
+Add:
+
+- 16-reasons jar
+- Memory timeline
+- Photo flipping
+- Scratch-to-reveal
+- Birthday cake
+- Interactive bouquet
+- Downloadable birthday card
+- Hidden notes
+
+### Priority 3 — Extra polish
+
+Add:
+
+- Optional progress saving
+- Creator editing panel
+- Improved transition details
+- Extra sound effects
+- Photo booth export
+- Performance optimizations
+
+If a premium upgrade risks breaking an original feature, preserve the original feature first.
+
+---
+
+# 16. DELIVERABLES
+
+Provide:
+
+1. A fully runnable web application.
+2. Complete source code.
+3. Clean, logical file structure.
+4. A centralized editable configuration file.
+5. Reusable components.
+6. Responsive styling.
+7. Required dependencies.
+8. Working SVG-based illustrations.
+9. Image and audio placeholders.
+10. Instructions for adding real media.
+11. Instructions for local preview.
+12. Instructions for free deployment.
+13. A final feature completion checklist.
+14. A test report distinguishing Passed, Failed and Not Tested.
+15. A list of remaining user-supplied assets.
+
+Do not provide only mockups or pseudocode.
+
+Build the actual functional experience.
+
+If your environment allows code execution and browser preview, run the application, inspect the result and correct problems before reporting completion.
+
+If code execution is unavailable, still provide complete working code and accurately explain what remains unverified.
+
+## FINAL CREATIVE DIRECTIVE
+
+This website should not feel like ten disconnected web pages.
+
+It should feel like a single beautiful, continuous journey through a handmade book of memories.
+
+Every letter should feel personal.
+
+Every photo should feel like a keepsake.
+
+Every animation should feel intentional.
+
+Every secret should reward curiosity.
+
+Every transition should preserve the magical atmosphere.
+
+When Prachi reaches the finale, the experience should feel like a thoughtfully made birthday gift that she can revisit and treasure.
+
+**Build a complete, polished, memorable interactive birthday scrapbook, not just a functional website.**

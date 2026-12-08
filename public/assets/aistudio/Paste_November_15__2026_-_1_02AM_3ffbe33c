@@ -1,0 +1,1086 @@
+# ULTIMATE GOOGLE AI STUDIO MASTER PROMPT
+## Prachi's 16th Birthday — A Magical 30-Minute Interactive Scrapbook Experience
+
+### YOUR ROLE
+
+Act as a world-class creative director, award-winning interactive web designer, senior React developer, animation engineer, 3D botanical artist, interactive storyteller, comedy writer, UX specialist, game designer, and quality assurance engineer.
+
+I want you to build a complete, functioning interactive birthday website for Prachi's 16th birthday.
+
+This is not an ordinary website. It is a handmade digital world filled with moving flowers, funny conversations, hidden messages, interactive games, memories, music, photographs, romantic letters, and surprising discoveries.
+
+**The primary goal is to create enough genuinely enjoyable content for Prachi to voluntarily explore for approximately 30 minutes.**
+
+Do not force her to wait for 30 minutes.
+
+Do not use artificial progress bars, mandatory delays, fake loading screens, or countdown locks to extend the experience.
+
+Instead, create interesting activities, meaningful content, branching choices, replayable interactions, funny reactions, and hidden discoveries.
+
+It should feel like the website is responding to her personality and curiosity.
+
+---
+
+# PART 1 — ANALYZE THE ATTACHED REFERENCE VIDEO
+
+I am uploading a short reference video showing a flower blooming against a dark background.
+
+Study this video carefully.
+
+The important visual characteristics are:
+
+- Almost black background.
+- A delicate, realistic brown tree branch.
+- Thin stems branching naturally.
+- Small pink unopened flower buds.
+- Gradual growth and blooming.
+- Soft pale-pink and white cherry-blossom-style flowers.
+- Layered translucent petals.
+- Warm golden light particles.
+- Subtle highlights within the flower centers.
+- Cinematic botanical presentation.
+- An elegant, almost magical transformation from a bare branch into a cluster of flowers.
+
+Use the video as the principal botanical animation reference.
+
+Do not merely place the reference video in the background.
+
+**Recreate the flower as a genuinely interactive, animated website component.**
+
+Its petals, buds, stems and interactive hotspots must respond to user actions.
+
+The flower should remain visually close to the reference in color, shape, structure, growth pattern, lighting and elegant atmosphere.
+
+Do not substitute a generic emoji flower, flat clipart or unrelated bouquet.
+
+---
+
+# PART 2 — THE SIGNATURE INTERACTIVE FLOWER
+
+## Component Name: MagicalBloomingBranch
+
+This component will become the signature visual element of the website.
+
+Create one detailed cherry-blossom branch, initially bare or mostly covered in tiny unopened buds.
+
+Use SVG with layered shapes and animation, or a lightweight 3D approach if it performs reliably on mobile.
+
+Use an organic branch shape, not a perfectly symmetrical pattern.
+
+### Botanical requirements
+
+The branch must include:
+
+- A textured brown main stem.
+- Several smaller branching stems.
+- At least 16 individual interactive buds.
+- Soft pink bud coverings.
+- Layered five-petal flower forms.
+- Pale-white and blush-pink petals.
+- Delicate flower centers.
+- Light stamens.
+- Subtle petal translucency.
+- Natural variation in blossom size and orientation.
+- Gentle swaying.
+- Soft floating pollen and glowing particles.
+
+### Flower blooming animation
+
+When a flower blooms, animate the following:
+
+Stage 1: The bud gently moves.
+
+Stage 2: Its pink outer petals begin separating.
+
+Stage 3: The petals unfold gradually in three dimensions or a convincing layered SVG approximation.
+
+Stage 4: The flower reaches full bloom.
+
+Stage 5: A small warm glow appears at its center.
+
+Stage 6: A couple of tiny petals drift away.
+
+The animation should be graceful, cinematic, and approximately 0.8–1.8 seconds per flower.
+
+Avoid all flowers blooming identically.
+
+### Interaction behavior
+
+When Prachi taps any unopened bud:
+
+1. The bud responds immediately.
+2. It opens into a flower.
+3. A tiny sound plays if audio is enabled.
+4. Small sparkles appear.
+5. A message appears beside the blossom.
+6. The flower stays bloomed.
+7. The interaction is saved in the local session.
+
+When a fully bloomed flower is tapped:
+
+- It can wiggle.
+- Release one or two petals.
+- Replay its message.
+- Offer a different humorous reaction occasionally.
+
+Provide generous touch targets without visually enlarging the flowers unnaturally.
+
+### Floating petals
+
+Petals should drift naturally, not move in repetitive straight lines.
+
+Use subtle rotation, changing speed and gentle wind movement.
+
+Limit the number of simultaneous particles for performance.
+
+Respect reduced-motion preferences.
+
+---
+
+# PART 3 — COMPLETELY REDESIGN THE FIRST SCREEN
+
+## Screen Name: The Flower That Was Waiting for Prachi
+
+This must be the most unique and memorable welcome experience.
+
+### Initial appearance
+
+A full-screen black-to-deep-burgundy background.
+
+Tiny golden particles slowly float through the darkness.
+
+A small, delicate cherry-blossom branch begins growing from the lower central area.
+
+The atmosphere should feel intimate, magical and slightly mysterious.
+
+Above the branch, reveal handwritten text:
+
+"Excuse me... are you Prachi? 👀"
+
+Underneath, show two playful buttons:
+
+"Yes, that's me"
+
+"Nope, wrong person"
+
+### If she taps YES
+
+The branch gives a tiny happy bounce.
+
+A small flower opens.
+
+Display:
+
+"FINALLY! I've been waiting for you."
+
+After a brief pause:
+
+"Do you know how difficult it is to look this pretty for someone? 😭"
+
+Then:
+
+"Anyway... I have something for you."
+
+Reveal the next interactions.
+
+### If she taps NO
+
+The branch gently tilts as though confused.
+
+Display:
+
+"Hmm... suspicious. You look exactly like the birthday girl."
+
+Show:
+
+"Okay fine, I'm Prachi"
+
+"I'm her secret twin"
+
+If she chooses the twin option, respond:
+
+"Interesting. Does your twin also deserve 16 birthday surprises?"
+
+Then guide the visitor playfully back into the experience.
+
+Never trap the user in a repeated question.
+
+### Interactive dialogue system
+
+Create a small, cute dialogue bubble near the branch.
+
+The flower should appear to have a playful personality.
+
+It is not an actual talking human.
+
+It can communicate through animated speech bubbles, expressions made through flower movement, and subtle sound cues.
+
+Include around 20–30 varied, prewritten contextual lines.
+
+Do not require a paid AI API or pretend that a static response system is generative intelligence.
+
+### Example funny lines
+
+"Hey! That tickles! 🌸"
+
+"Careful, these petals are designer."
+
+"I'm literally blooming under pressure."
+
+"Wait... you're actually opening all of them?"
+
+"I was told you're the special one."
+
+"Excuse me, I'm trying to look mysterious."
+
+"Not me blushing in front of the birthday girl."
+
+"Okay, you're officially my favorite human."
+
+"That's a lot of attention for one tiny flower."
+
+"I have secrets. Unfortunately, I'm terrible at keeping them."
+
+Randomize suitable reactions while avoiding repetitive dialogue.
+
+Make the humor sweet, slightly dramatic, charming and age-appropriate.
+
+Do not be rude, insulting or embarrassing.
+
+---
+
+# PART 4 — THE FIRST INTERACTIVE MINI-GAME
+
+## Game: Help Me Bloom
+
+After the opening greeting, the branch says:
+
+"There's one tiny problem..."
+
+"I haven't bloomed properly."
+
+"Will you help me? 🥺"
+
+Show three tactile paper-style choices:
+
+### WATER ME
+
+When she taps Water Me:
+
+- A cute vintage watering can appears.
+- Water droplets fall.
+- The branch grows slightly.
+- Two or three buds bloom.
+- The flower responds:
+
+"AHHH! Much better."
+
+"I feel expensive now."
+
+### COMPLIMENT ME
+
+When she taps Compliment Me:
+
+Show three funny choices:
+
+"You're prettier than my Pinterest board."
+
+"You look like a main character."
+
+"You're cute, but Prachi is cuter."
+
+The branch reacts differently to every choice.
+
+For the third option:
+
+"Okay... valid. I can't compete with the birthday girl."
+
+Bloom two more flowers.
+
+### TICKLE ME
+
+Allow the visitor to rub or gently tap the branch.
+
+The branch wiggles.
+
+Petals shake.
+
+Display:
+
+"STOPPP, I'm ticklish!"
+
+Then:
+
+"Okay, do it again."
+
+After several interactions:
+
+"You're enjoying this way too much."
+
+Provide a keyboard-accessible Tap to Tickle button as an alternative.
+
+### Completion
+
+The game has multiple possible sequences.
+
+Do not require a particular answer.
+
+Allow the user to continue at any time after the first meaningful interaction.
+
+Do not disable the forward button just to extend screen time.
+
+---
+
+# PART 5 — THE 16 SECRET BLOSSOMS
+
+The branch contains 16 special flower buds.
+
+Each bud reveals something different when tapped.
+
+Use a carefully designed progression of discoveries.
+
+1. A cute compliment.
+2. A funny birthday message.
+3. A small animated heart.
+4. A secret handwritten note.
+5. A tiny memory photo.
+6. A playful question.
+7. A sweet one-line message.
+8. A miniature spinning heart locket.
+9. A small pink butterfly animation.
+10. A cute animated sticker.
+11. A personal photo caption.
+12. A romantic postcard.
+13. A miniature gift box.
+14. A special golden sparkle animation.
+15. A tiny voice-note invitation.
+16. The main birthday-card reveal.
+
+These discoveries should be configurable.
+
+Do not invent personal photographs, real dates, real shared memories or authentic voice recordings.
+
+Use styled placeholders if assets are missing.
+
+### Special effect
+
+After several blossoms have opened, the camera gently pulls back.
+
+The blossom arrangement subtly forms the outline of a heart through motion and composition.
+
+The final flower becomes a sparkling golden-pink blossom.
+
+A small wax-sealed envelope appears among the petals.
+
+Its label reads:
+
+"For Prachi. Open with a smile."
+
+When tapped, the envelope unfolds and reveals the original birthday card.
+
+This must transition smoothly to the existing Screen 1 birthday scrapbook experience.
+
+Avoid presenting the flower as a disconnected intro screen.
+
+It is part of the same continuous scrapbook.
+
+---
+
+# PART 6 — DESIGN FOR AN OPTIONAL 30-MINUTE JOURNEY
+
+The website must have approximately 25–35 minutes of meaningful optional content.
+
+This is an experience design target, not a forced runtime.
+
+Design the journey as follows:
+
+### Flower welcome and exploration
+Approximate exploration time: 4 minutes.
+
+Include:
+- Funny introduction
+- Branch dialogue
+- Watering interaction
+- Compliment interaction
+- Tickle interaction
+- 16 flower surprises
+
+### Birthday card and love letter
+Approximate exploration time: 4 minutes.
+
+Include:
+- Birthday countdown
+- Animated wax seal
+- Interactive envelope
+- Letter unfolding
+- Typewriter effect
+- Optional hidden notes
+- Letter replay
+
+### Romantic lockets and playful choices
+Approximate exploration time: 3 minutes.
+
+Include:
+- Two opening lockets
+- Personalized photographs
+- Hidden postcard
+- Playful YES/NO interaction
+- Cute secret effects
+
+### Chibi reunion and keepsake room
+Approximate exploration time: 4 minutes.
+
+Include:
+- Animated chibi hug
+- Hug replay
+- Camera keepsake
+- Gramophone keepsake
+- Lily note
+- Secret envelope
+
+### 16-reasons jar and memory exploration
+Approximate exploration time: 7 minutes.
+
+Include:
+- 16 interactive folded notes
+- Personal reasons she is special
+- Polaroid gallery
+- Photos with flip-to-read captions
+- Optional memory timeline
+- Short playful interactions
+
+### Bouquet and photo booth
+Approximate exploration time: 5 minutes.
+
+Include:
+- Interactive bouquet
+- Flower selection
+- Eight bouquet messages
+- Secret scratch card
+- Photo booth animation
+- Downloadable photo strip
+
+### Birthday cake and finale
+Approximate exploration time: 3 minutes.
+
+Include:
+- Birthday song
+- Interactive 16-candle cake
+- Candle-blowing interaction
+- Secret final envelope
+- Confetti and petals
+- Downloadable birthday greeting
+- Replay
+
+### Pacing principles
+
+The experience should keep introducing new interaction types.
+
+Avoid repetition merely to fill time.
+
+No individual interaction should feel unnecessarily slow.
+
+Add optional exploration pathways.
+
+Allow skipping long animations.
+
+Allow navigation backward.
+
+Do not forcibly lock progress behind arbitrary delays or perfect quiz answers.
+
+The objective is to keep her interested, not to prevent her from leaving.
+
+---
+
+# PART 7 — MORE INTERACTIVE SURPRISES
+
+Add the following playful features to the existing 10-screen structure.
+
+## A. Love Notes Jar
+
+A glass jar contains 16 folded paper messages.
+
+Every note is individually tappable.
+
+When she picks one:
+
+- The note floats upward.
+- The paper unfolds.
+- An editable message appears.
+- A heart stamp marks that note as opened.
+
+Provide a progress indicator such as "6 of 16 notes discovered."
+
+Let her reread every note freely.
+
+Use varied notes: sweet, funny, appreciative, and sentimental.
+
+All notes must be editable in the configuration.
+
+## B. Two Truths and a Silly Lie
+
+Add a playful optional quiz card.
+
+Show three short statements.
+
+Let Prachi guess the funny one.
+
+Use editable content, not fabricated relationship history.
+
+Make incorrect answers funny, not frustrating.
+
+Give a sweet response regardless of the answer.
+
+## C. Find the Hidden Heart
+
+Place a small heart inside a vintage scrapbook illustration.
+
+When tapped, it reveals a short message.
+
+Include a Show Hint button.
+
+Keep the puzzle solvable on mobile.
+
+## D. Interactive Butterfly
+
+A tiny pink butterfly occasionally appears near the flower branch.
+
+When tapped, it flies to a different flower and leaves a tiny sparkle trail.
+
+After several interactions, it reveals a secret note.
+
+Keep this optional and accessible.
+
+## E. Funny Sticker Reactions
+
+Use tiny handmade stickers featuring expressions such as:
+
+- Dramatic flower
+- Blushing heart
+- Sleepy moon
+- Excited star
+- Smiling envelope
+
+These should react to user taps.
+
+Do not overwhelm the page.
+
+## F. Little Message From the Flower
+
+Allow the flower to reappear as a small decorative corner companion on selected later screens.
+
+It can display occasional short comments about the activity.
+
+Examples:
+
+"You're still here? I knew you'd like this."
+
+"Okay, this photo is adorable."
+
+"I wasn't ready for that much cuteness."
+
+"Don't mind me. I'm just emotionally supporting the scrapbook."
+
+Include a Hide Flower Companion option.
+
+Do not use disruptive popups.
+
+Do not let the flower cover photos or navigation controls.
+
+---
+
+# PART 8 — RETAIN THE ORIGINAL 10-SCREEN SCRAPBOOK
+
+I am also uploading my existing birthday scrapbook specification.
+
+Preserve its important details:
+
+- Prachi's name.
+- 16th birthday.
+- December 9, 2026.
+- Original sender signature: "low budget eiffel tower".
+- Vintage burgundy, cream, pink and gold palette.
+- Original letter text.
+- Original postcard quote.
+- Heart lockets.
+- Chibi couple.
+- Keepsake collection.
+- Polaroid memories.
+- Bouquet messages.
+- Photo booth.
+- YouTube birthday song.
+- Final birthday envelope.
+- Celebratory confetti finale.
+
+Treat the blooming flower as the interactive opening layer of the existing experience.
+
+Keep exactly 10 main scrapbook screens after the opening interaction, rather than unintentionally restructuring the entire project.
+
+New activities may be implemented within existing screens as expandable experiences, small games, modals or overlays.
+
+Make the transition from the flower to the birthday card look like the first flower is opening a physical scrapbook.
+
+---
+
+# PART 9 — PERSONALIZATION
+
+Create one centralized typed configuration file.
+
+It must include:
+
+girlName: "Prachi"
+
+birthday: "2026-12-09"
+
+birthdayTimezone: "Asia/Kolkata"
+
+yourName: "low budget eiffel tower"
+
+flowerDialogue
+
+flowerCompliments
+
+flowerSecrets
+
+flowerBloomMessages
+
+birthdayLetter
+
+reasonNotes16
+
+photoGallery
+
+photoCaptions
+
+memoryTimeline
+
+bouquetMessages
+
+backgroundMusicUrl
+
+voiceNoteUrl
+
+youtubeId
+
+finalBirthdayWish
+
+enableFlowerCompanion
+
+enableFlowerGame
+
+enableHiddenHearts
+
+enableProgressSaving
+
+enableReducedMotion
+
+All personal messages must be customizable.
+
+Build a convenient way to update the content without modifying multiple components.
+
+If an editor is provided without a backend, it may use local state, localStorage and JSON import/export.
+
+Do not falsely describe local changes as permanently published updates for everyone.
+
+---
+
+# PART 10 — FLOWER ANIMATION TECHNICAL REQUIREMENTS
+
+The flower is the visual centerpiece, so prioritize animation quality.
+
+### Preferred implementation
+
+Build a reusable React + TypeScript component using a carefully authored SVG branch and layered SVG blossoms, enhanced by Motion animations.
+
+A lightweight Three.js implementation is acceptable only if it provides substantially better depth without degrading performance or reliability.
+
+### Implementation ideas
+
+Represent each bud using its own data structure:
+
+- id
+- anchorPosition
+- branchAngle
+- scale
+- bloomState
+- bloomProgress
+- unlockedMessage
+- interactionCount
+- particleOrigin
+
+Possible states:
+
+DORMANT
+
+WAKING
+
+OPENING
+
+BLOOMED
+
+REACTING
+
+Each bud should animate independently.
+
+### Petals
+
+Build petals as layered paths with:
+
+- Soft pink outer edges.
+- Pale translucent interiors.
+- Slight gradient shading.
+- Delicate central veins.
+- Variable bloom rotation.
+- Natural organic irregularity.
+
+### Branch motion
+
+Use subtle transformation around joint locations.
+
+The branch should bend gently, not move like a rigid stick.
+
+### Lighting
+
+Use warm highlights and small golden particles.
+
+Avoid overly strong neon outlines.
+
+### Performance
+
+Target smooth animations on common mobile devices.
+
+Use:
+
+- RequestAnimationFrame where necessary.
+- CSS transformations.
+- Memoized components.
+- Controlled particle counts.
+- Proper cleanup.
+- Reduced-motion fallbacks.
+- Visibility-based pause behavior.
+
+Do not use a permanently looping 4K video as a substitute for actual flower interaction.
+
+---
+
+# PART 11 — FUNNY AND EMOTIONAL STORYTELLING
+
+The website's personality should be:
+
+- Sweet
+- Cute
+- Lightly dramatic
+- Slightly mischievous
+- Romantic
+- Playful
+- Warm
+- Respectful
+- Age-appropriate
+
+Use short dialogue bubbles rather than long walls of text.
+
+Alternate between:
+
+1. Funny moments.
+2. Interactive moments.
+3. Small mysteries.
+4. Emotional personal messages.
+5. Music and quiet moments.
+6. Creative surprises.
+
+Don't play the same joke repeatedly.
+
+Don't make the flower guilt-trip her into staying.
+
+The flower may make a playful joke about waiting for her, but should never pressure her to remain on the website.
+
+A "Continue" button must always be easy to find.
+
+---
+
+# PART 12 — MUSIC AND SOUND DESIGN
+
+Create a gentle original background music-box melody.
+
+Use an HTML audio player if a real configured music file is supplied.
+
+Start music only after user interaction.
+
+Add small optional sounds for:
+
+- Flower blooming
+- Envelope opening
+- Locket clicking
+- Water droplets
+- Sparkles
+- Buttons
+- Camera shutter
+- Gift opening
+- Cake reveal
+
+All sound effects should be gentle and unobtrusive.
+
+Provide a persistent mute button.
+
+When voice messages or YouTube playback begin, pause or duck background audio appropriately.
+
+Handle autoplay restrictions gracefully.
+
+Do not use copyrighted music without a properly supplied authorized audio file.
+
+---
+
+# PART 13 — VISUAL QUALITY
+
+The website should look like premium motion-design work.
+
+Use:
+
+- Deep dark backgrounds.
+- Soft cinematic lighting.
+- Detailed botanical graphics.
+- Layered scrapbook textures.
+- Realistic paper folding.
+- Handwritten typography.
+- Metallic highlights.
+- Small animated particles.
+- Soft romantic colors.
+- Elegant depth and shadow.
+- Beautiful transitions.
+
+Do not use generic card layouts for every screen.
+
+Do not overuse emojis.
+
+Do not use stretched photographs.
+
+Do not let visual effects interfere with reading messages.
+
+The design should feel cohesive from the first blooming bud to the final birthday cake.
+
+---
+
+# PART 14 — MOBILE-FIRST EXPERIENCE
+
+The main device will likely be a smartphone.
+
+Optimize thoroughly for:
+
+- 360 × 640
+- 390 × 844
+- 430 × 932
+- 768 × 1024
+- Desktop 16:9 layouts
+
+Requirements:
+
+- Responsive flower scaling.
+- Comfortable touch targets.
+- No horizontal overflow.
+- Legible captions.
+- No flower/button overlaps.
+- Safe-area support.
+- Smooth scrolling where necessary.
+- Good performance on Android and iPhone browsers.
+- Reliable viewport resizing.
+- Proper handling of orientation changes.
+
+Provide generous interaction targets even for visually tiny buds.
+
+Ensure that small petals are not the only way to activate content.
+
+---
+
+# PART 15 — ACCESSIBILITY AND USER CONTROL
+
+Implement:
+
+- Reduced-motion support.
+- Keyboard navigation.
+- Focus indicators.
+- Screen-reader-friendly descriptions.
+- Escape key for modals.
+- Skip intro animation.
+- Skip mini-games.
+- Music controls.
+- Subtitles or text equivalents for voice content.
+- Accessible alternatives to rubbing, dragging and swiping.
+- No forced waiting.
+- No endless hidden-button interactions.
+- No automatic microphone or camera permission requests.
+
+Make the website delightful without making it difficult to use.
+
+---
+
+# PART 16 — SMART PROGRESS SYSTEM
+
+Save optional local progress, including:
+
+- Completed flower blooms.
+- Discovered secret messages.
+- Opened keepsakes.
+- Read notes.
+- Viewed memories.
+- Completed optional mini-games.
+- Current scrapbook screen.
+
+If the browser is refreshed, offer:
+
+"Welcome back, Prachi 🤍"
+
+Buttons:
+
+"Continue My Story"
+
+"Start From the Beginning"
+
+Do not exaggerate or fabricate elapsed visit time.
+
+If an optional elapsed-time indicator is shown, label it accurately and do not use it to gate content.
+
+---
+
+# PART 17 — ENDING THE 30-MINUTE EXPERIENCE
+
+Create an emotionally satisfying finale regardless of whether Prachi completes every optional activity.
+
+The ending should not depend on spending a minimum number of minutes.
+
+At the finale:
+
+1. Show the elegant birthday cake with 16 candles.
+2. Invite her to make a wish.
+3. Let her tap to blow the candles out.
+4. Reveal the final birthday envelope.
+5. Display the personalized message.
+6. Play a gentle celebratory animation.
+7. Let the birthday flower return.
+8. Show the fully bloomed branch.
+9. Scatter soft pink petals.
+10. Offer a downloadable birthday keepsake.
+
+### Final flower dialogue
+
+"Well... look at us."
+
+"I was just a tiny branch when you arrived."
+
+"And now I'm all flowers."
+
+"Some people just make everything bloom."
+
+"Happy 16th Birthday, Prachi. 🤍"
+
+Then show:
+
+"Made with love, by low budget eiffel tower"
+
+Provide a Replay option.
+
+---
+
+# PART 18 — REAL TESTING
+
+Before declaring completion, actually test the application where tooling is available.
+
+Check:
+
+- Flower branch rendering.
+- All 16 clickable buds.
+- Bloom animations.
+- Water Me game.
+- Compliment interactions.
+- Tickle interactions.
+- Funny dialogue branching.
+- Flower message progression.
+- Heart formation transition.
+- Opening birthday card.
+- All 10 scrapbook screens.
+- Music initialization.
+- Music mute/unmute.
+- Audio and video synchronization.
+- Touch and drag behavior.
+- Keyboard alternatives.
+- Memory gallery.
+- Photo booth.
+- Downloadable cards.
+- Progress persistence.
+- Refresh recovery.
+- Countdown and timezone.
+- Mobile responsiveness.
+- Reduced-motion behavior.
+- Missing media placeholders.
+- Console errors.
+- Production build.
+
+Use automated tests where supported.
+
+Mark any unavailable test as Not Tested, not Passed.
+
+Fix discovered defects before delivering the final build.
+
+---
+
+# PART 19 — DELIVERABLES
+
+Build the actual website, not just a description.
+
+Provide:
+
+1. Complete working React + TypeScript application.
+2. Full interactive flower component.
+3. All 16 animated blossoms.
+4. Working intro interactions.
+5. Playful dialogue system.
+6. Functional mini-games.
+7. Complete original scrapbook.
+8. New 30-minute exploration content.
+9. Central configuration.
+10. Responsive styling.
+11. Audio controller.
+12. Decorative SVG artwork.
+13. Real image placeholders.
+14. Local progress-saving feature.
+15. Downloadable birthday keepsakes.
+16. Clear project file structure.
+17. Installation instructions.
+18. Preview instructions.
+19. Deployment instructions.
+20. Completed test report.
+
+Do not merely output a static mockup or a non-functional animation.
+
+If the environment supports building and previewing, implement and validate the actual website.
+
+Do not invent test results or claim that missing media has already been added.
+
+---
+
+# FINAL INSTRUCTION — MOST IMPORTANT
+
+This entire project should be built around one magical idea:
+
+**A tiny flower waited for Prachi, and as she interacts with the website, the flower gradually blooms into something beautiful.**
+
+The flower introduces her to the birthday world.
+
+It makes her laugh.
+
+It reacts when she touches it.
+
+It hides little messages.
+
+It helps her discover her birthday surprises.
+
+It becomes a companion during the scrapbook.
+
+And at the end, it returns fully bloomed.
+
+Create approximately 30 minutes of enjoyable, optional exploration through content and interaction.
+
+Do not artificially prolong the experience.
+
+**Make the first 20 seconds irresistible, the first few minutes funny and surprising, the middle deeply interactive, and the ending unforgettable.**
+
+Build the full, polished, interactive website with the attached flower video and original scrapbook specification as your main references.
